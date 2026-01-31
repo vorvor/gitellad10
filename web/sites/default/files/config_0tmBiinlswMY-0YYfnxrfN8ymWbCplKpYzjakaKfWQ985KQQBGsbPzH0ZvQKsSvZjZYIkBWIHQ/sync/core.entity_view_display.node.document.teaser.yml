@@ -1,0 +1,28 @@
+uuid: 5657b7dd-bee4-4e2d-9b84-6445f1fbbec8
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.document.field_description
+    - field.field.node.document.field_document
+    - field.field.node.document.field_image
+    - field.field.node.document.field_weight
+    - node.type.document
+  module:
+    - user
+id: node.document.teaser
+targetEntityType: node
+bundle: document
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_description: true
+  field_document: true
+  field_image: true
+  field_weight: true

@@ -1,0 +1,25 @@
+uuid: c2f322d2-e13e-4bab-ad81-24b07d8d78a2
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:69cafb87-857c-41cb-a87c-1457f431dbdc'
+  module:
+    - block_content
+  theme:
+    - gizella
+id: contact
+theme: gizella
+region: footer
+weight: -5
+provider: null
+plugin: 'block_content:69cafb87-857c-41cb-a87c-1457f431dbdc'
+settings:
+  id: 'block_content:69cafb87-857c-41cb-a87c-1457f431dbdc'
+  label: Contact
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

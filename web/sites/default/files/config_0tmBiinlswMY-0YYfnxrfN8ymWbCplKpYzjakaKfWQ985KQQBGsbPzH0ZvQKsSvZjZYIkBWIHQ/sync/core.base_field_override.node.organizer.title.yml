@@ -1,0 +1,18 @@
+uuid: bbce1136-e457-44ed-b022-f2c3c96f94b7
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.organizer
+id: node.organizer.title
+field_name: title
+entity_type: node
+bundle: organizer
+label: Név
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,35 @@
+uuid: 5afc6268-af78-4d83-80d7-5cfaaf2a9ecf
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.founders.field_description
+    - field.field.node.founders.field_image
+    - field.field.node.founders.field_titulus
+    - field.field.node.founders.field_weight
+    - node.type.founders
+  module:
+    - user
+id: node.founders.default
+targetEntityType: node
+bundle: founders
+mode: default
+content:
+  field_weight:
+    type: number_integer
+    label: above
+    settings:
+      thousand_separator: ''
+      prefix_suffix: true
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_description: true
+  field_image: true
+  field_titulus: true

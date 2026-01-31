@@ -1,0 +1,13 @@
+name: Hierarchical Term Selector
+description: An hierarchical select widget for taxonomy terms.
+type: module
+package: User interface
+core_version_requirement: ^9 || ^10
+dependencies:
+  - drupal:field
+  - drupal:taxonomy
+
+# Information added by Drupal.org packaging script on 2024-11-15
+version: '1.0.3'
+project: 'hts'
+datestamp: 1731669316

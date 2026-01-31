@@ -1,0 +1,25 @@
+uuid: 1a5ef155-91ab-4a75-af0f-228859b4a933
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:60e5a666-8716-4398-a356-08e0c5fd98a5'
+  module:
+    - block_content
+  theme:
+    - gizella
+id: footerallrights
+theme: gizella
+region: footer
+weight: -9
+provider: null
+plugin: 'block_content:60e5a666-8716-4398-a356-08e0c5fd98a5'
+settings:
+  id: 'block_content:60e5a666-8716-4398-a356-08e0c5fd98a5'
+  label: 'footer all rights'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

@@ -1,0 +1,14 @@
+_core:
+  default_config_hash: VDJxTZtQR21qB4lvOq8zszJZLvLKrSPQpdn2E3T71Ww
+langcode: en
+uuid: 82deed7f-fc78-4880-9499-00311de350d8
+name: 'Gizella díj'
+mail: vorosborisz@gmail.com
+slogan: ''
+page:
+  403: ''
+  404: ''
+  front: /node/37
+admin_compact_mode: false
+weight_select_max: 100
+default_langcode: en

@@ -1,0 +1,19 @@
+uuid: 1fdaa266-092c-44c1-8cd8-2f7779c3707b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_titulus
+    - node.type.organizer
+id: node.organizer.field_titulus
+field_name: field_titulus
+entity_type: node
+bundle: organizer
+label: Titulus
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

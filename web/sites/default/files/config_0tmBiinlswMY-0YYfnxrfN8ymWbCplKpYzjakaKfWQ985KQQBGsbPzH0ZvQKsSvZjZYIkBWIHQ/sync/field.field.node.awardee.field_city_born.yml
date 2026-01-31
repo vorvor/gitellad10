@@ -1,0 +1,29 @@
+uuid: 461ae850-1ccd-451f-b196-4ea6033f3936
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_city_born
+    - node.type.awardee
+    - taxonomy.vocabulary.city
+id: node.awardee.field_city_born
+field_name: field_city_born
+entity_type: node
+bundle: awardee
+label: Lakhely
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      city: city
+    sort:
+      field: name
+      direction: asc
+    auto_create: true
+    auto_create_bundle: ''
+field_type: entity_reference

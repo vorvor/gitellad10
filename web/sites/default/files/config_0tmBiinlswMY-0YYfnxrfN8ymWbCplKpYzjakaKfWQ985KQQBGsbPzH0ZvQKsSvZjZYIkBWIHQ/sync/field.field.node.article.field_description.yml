@@ -1,0 +1,21 @@
+uuid: b17eff93-dd0a-4dc3-a64f-a35375450510
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_description
+    - node.type.article
+  module:
+    - text
+id: node.article.field_description
+field_name: field_description
+entity_type: node
+bundle: article
+label: Leírás
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

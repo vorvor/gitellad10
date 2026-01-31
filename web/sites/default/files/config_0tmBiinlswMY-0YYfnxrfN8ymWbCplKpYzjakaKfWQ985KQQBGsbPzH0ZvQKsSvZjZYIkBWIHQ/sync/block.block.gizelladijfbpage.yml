@@ -1,0 +1,25 @@
+uuid: 7ecc776c-a414-4994-802b-7e947e674f02
+langcode: en
+status: false
+dependencies:
+  content:
+    - 'block_content:basic:b4df9d19-528d-4899-9d16-be631ae5d910'
+  module:
+    - block_content
+  theme:
+    - gizella
+id: gizelladijfbpage
+theme: gizella
+region: footer
+weight: -4
+provider: null
+plugin: 'block_content:b4df9d19-528d-4899-9d16-be631ae5d910'
+settings:
+  id: 'block_content:b4df9d19-528d-4899-9d16-be631ae5d910'
+  label: 'Gizella-díj FB page'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

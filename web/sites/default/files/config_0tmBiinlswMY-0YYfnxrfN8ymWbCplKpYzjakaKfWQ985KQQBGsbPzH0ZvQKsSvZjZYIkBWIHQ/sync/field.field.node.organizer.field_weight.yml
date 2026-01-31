@@ -1,0 +1,24 @@
+uuid: c1f58d23-01da-412e-bd70-ea9a728fe268
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_weight
+    - node.type.organizer
+  module:
+    - weight
+id: node.organizer.field_weight
+field_name: field_weight
+entity_type: node
+bundle: organizer
+label: Sorrend
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: '0'
+default_value_callback: ''
+settings:
+  range: '20'
+field_type: weight

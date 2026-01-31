@@ -1,0 +1,29 @@
+uuid: 8b8ea349-bd4f-49cb-bbc5-923d1040773b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_teacher
+    - node.type.awardee
+    - taxonomy.vocabulary.teacher
+id: node.awardee.field_teacher
+field_name: field_teacher
+entity_type: node
+bundle: awardee
+label: 'Jelölő tanár'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      teacher: teacher
+    sort:
+      field: name
+      direction: asc
+    auto_create: true
+    auto_create_bundle: ''
+field_type: entity_reference

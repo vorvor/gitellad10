@@ -1,0 +1,22 @@
+uuid: ecdd4878-2286-4bce-a1ff-d2a0442c3a50
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - gizella
+_core:
+  default_config_hash: KC12e0aosUnBBs5bd374JVcQjJaFNOSIHzu0dUGf22o
+id: gizella_messages
+theme: gizella
+region: header
+weight: 0
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {  }

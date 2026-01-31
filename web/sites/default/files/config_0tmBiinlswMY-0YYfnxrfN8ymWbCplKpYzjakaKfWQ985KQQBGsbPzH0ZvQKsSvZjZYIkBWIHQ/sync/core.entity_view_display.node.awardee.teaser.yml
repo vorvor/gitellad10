@@ -1,0 +1,42 @@
+uuid: 3f8172ea-e0af-4597-a5b9-622af9879dcc
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.awardee.field_award
+    - field.field.node.awardee.field_birth_date
+    - field.field.node.awardee.field_city_born
+    - field.field.node.awardee.field_class
+    - field.field.node.awardee.field_description
+    - field.field.node.awardee.field_image
+    - field.field.node.awardee.field_images
+    - field.field.node.awardee.field_school
+    - field.field.node.awardee.field_teacher
+    - field.field.node.awardee.field_weight
+    - field.field.node.awardee.field_year
+    - node.type.awardee
+  module:
+    - user
+id: node.awardee.teaser
+targetEntityType: node
+bundle: awardee
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_award: true
+  field_birth_date: true
+  field_city_born: true
+  field_class: true
+  field_description: true
+  field_image: true
+  field_images: true
+  field_school: true
+  field_teacher: true
+  field_weight: true
+  field_year: true

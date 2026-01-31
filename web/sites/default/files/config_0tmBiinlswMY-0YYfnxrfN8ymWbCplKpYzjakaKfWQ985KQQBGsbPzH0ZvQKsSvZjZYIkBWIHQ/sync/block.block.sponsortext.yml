@@ -1,0 +1,25 @@
+uuid: 6ab39208-03a5-48b8-bb3f-ad60b1643630
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:1227b170-d197-4f56-9f46-bc3c07ad5580'
+  module:
+    - block_content
+  theme:
+    - gizella
+id: sponsortext
+theme: gizella
+region: footer
+weight: -6
+provider: null
+plugin: 'block_content:1227b170-d197-4f56-9f46-bc3c07ad5580'
+settings:
+  id: 'block_content:1227b170-d197-4f56-9f46-bc3c07ad5580'
+  label: 'Sponsor text'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

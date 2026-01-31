@@ -1,0 +1,18 @@
+uuid: 2d2f89c2-4325-45cc-bb13-c3f6592bd4d4
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.awardee
+id: node.awardee.title
+field_name: title
+entity_type: node
+bundle: awardee
+label: Név
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

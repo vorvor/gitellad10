@@ -1,0 +1,23 @@
+uuid: dc9fd1ef-21b6-4b79-8209-637ba0e36648
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_birth_date
+    - node.type.awardee
+  module:
+    - yearonly
+id: node.awardee.field_birth_date
+field_name: field_birth_date
+entity_type: node
+bundle: awardee
+label: 'Születési év'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  yearonly_from: '1978'
+  yearonly_to: now
+field_type: yearonly

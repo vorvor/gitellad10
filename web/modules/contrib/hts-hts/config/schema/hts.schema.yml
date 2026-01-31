@@ -1,0 +1,16 @@
+field.widget.settings.hierarchical_term_selector:
+  type: mapping
+  label: 'Hierarchical Term Selector Settings'
+  mapping:
+    hierarchical_term_selector:
+      type: mapping
+      mapping:
+        label_level:
+          type: text
+          label: 'Label per level'
+        description_level:
+          type: text
+          label: 'Description per level'
+        none_label:
+          type: text
+          label: 'The "no selection" label'

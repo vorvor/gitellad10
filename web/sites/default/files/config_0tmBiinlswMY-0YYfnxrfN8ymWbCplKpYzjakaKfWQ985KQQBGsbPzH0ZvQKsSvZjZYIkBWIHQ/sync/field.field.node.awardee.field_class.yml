@@ -1,0 +1,19 @@
+uuid: 4065ea66-e1e4-4727-9630-3893a9dd352a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_class
+    - node.type.awardee
+id: node.awardee.field_class
+field_name: field_class
+entity_type: node
+bundle: awardee
+label: Osztály
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,69 @@
+uuid: de50a8dc-3b66-4d0a-8089-13619692a239
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.basic
+    - field.field.block_content.basic.body
+    - field.field.block_content.basic.field_image
+    - image.style.thumbnail
+  module:
+    - image
+    - insert
+    - text
+_core:
+  default_config_hash: jAps3FCxvKecABS_tgExbhCZrBLQB3bNPWw18WjE3ss
+id: block_content.basic.default
+targetEntityType: block_content
+bundle: basic
+mode: default
+content:
+  body:
+    type: text_textarea_with_summary
+    weight: -4
+    region: content
+    settings:
+      rows: 9
+      summary_rows: 3
+      placeholder: ''
+      show_summary: false
+    third_party_settings: {  }
+  field_image:
+    type: image_image
+    weight: 26
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings:
+      insert:
+        styles:
+          bo: bo
+          gallery: gallery
+          gallery_main_image: gallery_main_image
+          large: large
+          medium: medium
+          insert__auto: 0
+          link: 0
+          icon_link: 0
+          image: 0
+          audio: 0
+          video: 0
+          thumbnail: 0
+          wide: 0
+        default: gallery_main_image
+        auto_image_style: image
+        link_image: ''
+        width: ''
+        caption: 0
+        align: 0
+        rotate: 0
+  info:
+    type: string_textfield
+    weight: -5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden: {  }

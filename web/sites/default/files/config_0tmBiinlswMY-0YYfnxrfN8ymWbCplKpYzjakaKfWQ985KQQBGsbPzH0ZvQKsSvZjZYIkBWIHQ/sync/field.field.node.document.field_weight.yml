@@ -1,0 +1,24 @@
+uuid: a49e6022-2286-4476-893c-ab1f8e1bd853
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_weight
+    - node.type.document
+  module:
+    - weight
+id: node.document.field_weight
+field_name: field_weight
+entity_type: node
+bundle: document
+label: Sorrend
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: '0'
+default_value_callback: ''
+settings:
+  range: '20'
+field_type: weight

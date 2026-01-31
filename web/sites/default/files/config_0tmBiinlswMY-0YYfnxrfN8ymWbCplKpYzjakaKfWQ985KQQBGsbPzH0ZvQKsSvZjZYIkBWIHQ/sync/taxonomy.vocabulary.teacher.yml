@@ -1,0 +1,8 @@
+uuid: 14a9d6ba-3283-4963-985f-54b31fe6411c
+langcode: en
+status: true
+dependencies: {  }
+name: Teacher
+vid: teacher
+description: ''
+weight: 0

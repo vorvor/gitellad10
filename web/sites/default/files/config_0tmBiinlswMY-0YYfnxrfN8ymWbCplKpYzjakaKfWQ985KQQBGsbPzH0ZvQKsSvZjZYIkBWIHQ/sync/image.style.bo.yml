@@ -1,0 +1,23 @@
+uuid: 03662cd2-7283-4c80-bcbf-17c9a4d2bd54
+langcode: en
+status: true
+dependencies: {  }
+name: bo
+label: Box
+effects:
+  c750cc9e-7d6c-4c00-bddc-b2f968102766:
+    uuid: c750cc9e-7d6c-4c00-bddc-b2f968102766
+    id: image_scale
+    weight: 1
+    data:
+      width: 150
+      height: null
+      upscale: false
+  73e83b68-999d-49d6-b1c4-ce3bf145d0cc:
+    uuid: 73e83b68-999d-49d6-b1c4-ce3bf145d0cc
+    id: image_crop
+    weight: 2
+    data:
+      width: 150
+      height: 150
+      anchor: center-top

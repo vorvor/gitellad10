@@ -1,0 +1,30 @@
+uuid: d3c4a3a9-5061-4ee2-9ee2-d0d26aa1780a
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:1bdc3af5-da39-436d-8e98-87e6955c44e5'
+  module:
+    - block_content
+    - system
+  theme:
+    - gizella
+id: frontblock1
+theme: gizella
+region: content
+weight: -2
+provider: null
+plugin: 'block_content:1bdc3af5-da39-436d-8e98-87e6955c44e5'
+settings:
+  id: 'block_content:1bdc3af5-da39-436d-8e98-87e6955c44e5'
+  label: 'Front block 1'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '<front>'

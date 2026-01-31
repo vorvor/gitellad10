@@ -1,0 +1,5 @@
+# Schema for the views plugins of the HTS module.
+
+views.filter.hts_taxonomy_index_tid:
+  type: views.filter.taxonomy_index_tid
+  label: 'HTS Taxonomy term ID'

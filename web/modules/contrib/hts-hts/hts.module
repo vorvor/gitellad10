@@ -1,0 +1,64 @@
+<?php
+
+/**
+ * @file
+ * File to handle hooks for hts module.
+ */
+
+/**
+ * Implements hook_views_plugins_filter_alter().
+ */
+function hts_views_plugins_filter_alter(array &$plugins) {
+  foreach (['taxonomy_index_tid'] as $plugin) {
+    if (isset($plugins[$plugin])) {
+      $plugins[$plugin]['class'] = $plugins['hts_' . $plugin]['class'];
+    }
+  }
+}
+
+/**
+ * Helper function to load only a single ancestry for a given term.
+ *
+ * A single ancestry is needed because for terms with multiple parents, the
+ * hierarchy cannot be determined.
+ *
+ * @param int $tid
+ *   The taxonomy term ID.
+ * @param string $target_type
+ *   The entity type. Defaults to 'taxonomy_term'.
+ *
+ * @return array
+ *   An array of term parents.
+ *
+ * @see \Drupal\taxonomy\TermStorage::loadAllParents
+ *
+ * @todo Remove this when https://www.drupal.org/node/2793243 lands.
+ */
+function hts_term_load_all_parents($tid, $target_type = 'taxonomy_term') {
+  $parents_all = &drupal_static(__FUNCTION__, []);
+  if (!isset($parents_all[$tid])) {
+    $parents = [];
+    /** @var \Drupal\taxonomy\TermStorageInterface $storage */
+    $storage = \Drupal::entityTypeManager()->getStorage($target_type);
+    if ($term = $storage->load($tid)) {
+      $parents[$term->id()] = $term;
+      $terms_to_search[] = $term->id();
+
+      while ($tid = array_shift($terms_to_search)) {
+        if ($new_parents = $storage->loadParents($tid)) {
+          // Here, only take the first parent found. This differs from
+          // the `loadAllParents` method.
+          $new_parent = reset($new_parents);
+          if ($new_parent != NULL) {
+            if (!isset($parents[$new_parent->id()])) {
+              $parents[$new_parent->id()] = $new_parent;
+              $terms_to_search[] = $new_parent->id();
+            }
+          }
+        }
+      }
+    }
+    $parents_all[$tid] = $parents;
+  }
+  return $parents_all[$tid];
+}

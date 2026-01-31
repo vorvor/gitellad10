@@ -1,0 +1,23 @@
+uuid: 5923672a-e231-4714-bf25-1b19090e9938
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_award
+    - node.type.awardee
+  module:
+    - options
+id: node.awardee.field_award
+field_name: field_award
+entity_type: node
+bundle: awardee
+label: Elismerése
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: '0'
+default_value_callback: ''
+settings: {  }
+field_type: list_string

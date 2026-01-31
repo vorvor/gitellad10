@@ -1,0 +1,20 @@
+{{ lead|raw }}
+<div id="gizella-inner" class="flex">
+	<div id="left">
+		<div id="gizella-video">
+			<iframe width="560" height="315" src="https://www.youtube.com/embed/WVsdb2y0T40" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+		</div>
+		<div id="awardee-block">
+			<h2>Gizella-díjasok névsora</h2>
+			{{ awardee_list }}
+		</div>
+	</div>
+	<div id="right">
+		<div id="organizers-block" class="img-round">
+			{{ organizers }}
+		</div>
+		<div id="gizella-body">
+			{{ body | raw }}
+		</div>
+	</div>
+</div>

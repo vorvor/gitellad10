@@ -1,0 +1,22 @@
+uuid: 18ae60eb-9bf6-487e-a73a-a972a44ae905
+langcode: en
+status: true
+dependencies:
+  theme:
+    - gizella
+_core:
+  default_config_hash: Qf2BoIzd9py5AYXZj8fJzCYDyVk1-AWXcu-AqQeDZKA
+id: gizella_local_tasks
+theme: gizella
+region: content
+weight: -6
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Tabs
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility: {  }

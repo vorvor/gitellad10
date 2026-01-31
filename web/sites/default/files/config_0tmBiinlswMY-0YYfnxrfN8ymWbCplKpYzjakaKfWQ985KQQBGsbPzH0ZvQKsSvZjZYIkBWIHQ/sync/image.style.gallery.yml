@@ -1,0 +1,23 @@
+uuid: 21ba5b91-4856-4404-a3ec-2cf9fe6e80b2
+langcode: en
+status: true
+dependencies: {  }
+name: gallery
+label: gallery
+effects:
+  987b55b6-c39b-4cdf-9a10-b4b6c6a4d24b:
+    uuid: 987b55b6-c39b-4cdf-9a10-b4b6c6a4d24b
+    id: image_scale
+    weight: 1
+    data:
+      width: 200
+      height: 110
+      upscale: false
+  89f93c3f-1c6f-4492-9213-3487fe05fb7c:
+    uuid: 89f93c3f-1c6f-4492-9213-3487fe05fb7c
+    id: image_crop
+    weight: 2
+    data:
+      width: 200
+      height: 110
+      anchor: center-center

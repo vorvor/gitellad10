@@ -1,0 +1,25 @@
+uuid: 1c4d96b7-4dcb-4fcb-8baf-64ff51503c78
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:c4789b1c-661d-46ce-a68d-c399dbad1a6f'
+  module:
+    - block_content
+  theme:
+    - gizella
+id: sponsors
+theme: gizella
+region: footer
+weight: -8
+provider: null
+plugin: 'block_content:c4789b1c-661d-46ce-a68d-c399dbad1a6f'
+settings:
+  id: 'block_content:c4789b1c-661d-46ce-a68d-c399dbad1a6f'
+  label: Sponsors
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

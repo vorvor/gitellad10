@@ -1,0 +1,122 @@
+uuid: 21c0e472-2180-4e6f-b521-ac98eea6fdb6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.awardee.field_award
+    - field.field.node.awardee.field_birth_date
+    - field.field.node.awardee.field_city_born
+    - field.field.node.awardee.field_class
+    - field.field.node.awardee.field_description
+    - field.field.node.awardee.field_image
+    - field.field.node.awardee.field_images
+    - field.field.node.awardee.field_school
+    - field.field.node.awardee.field_teacher
+    - field.field.node.awardee.field_weight
+    - field.field.node.awardee.field_year
+    - node.type.awardee
+  module:
+    - image
+    - options
+    - text
+    - user
+    - yearonly
+id: node.awardee.default
+targetEntityType: node
+bundle: awardee
+mode: default
+content:
+  field_award:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 108
+    region: content
+  field_birth_date:
+    type: yearonly_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_city_born:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 110
+    region: content
+  field_class:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 109
+    region: content
+  field_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 105
+    region: content
+  field_image:
+    type: image
+    label: above
+    settings:
+      image_link: ''
+      image_style: ''
+    third_party_settings: {  }
+    weight: 107
+    region: content
+  field_images:
+    type: image
+    label: above
+    settings:
+      image_link: ''
+      image_style: ''
+    third_party_settings: {  }
+    weight: 106
+    region: content
+  field_school:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_teacher:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  field_weight:
+    type: number_integer
+    label: above
+    settings:
+      thousand_separator: ''
+      prefix_suffix: true
+    third_party_settings: {  }
+    weight: 111
+    region: content
+  field_year:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

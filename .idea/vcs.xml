@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/web/modules/contrib/insert" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/web/modules/contrib/yearonly" vcs="Git" />
+  </component>
+</project>

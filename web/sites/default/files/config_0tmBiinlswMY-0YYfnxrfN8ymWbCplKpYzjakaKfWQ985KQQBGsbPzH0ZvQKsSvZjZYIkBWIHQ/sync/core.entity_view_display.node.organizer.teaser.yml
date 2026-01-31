@@ -1,0 +1,30 @@
+uuid: ced5e7fe-952e-4405-b055-1f942c3cda9b
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.organizer.field_description
+    - field.field.node.organizer.field_image
+    - field.field.node.organizer.field_titulus
+    - field.field.node.organizer.field_weight
+    - field.field.node.organizer.field_year
+    - node.type.organizer
+  module:
+    - user
+id: node.organizer.teaser
+targetEntityType: node
+bundle: organizer
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_description: true
+  field_image: true
+  field_titulus: true
+  field_weight: true
+  field_year: true

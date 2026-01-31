@@ -1,0 +1,8 @@
+uuid: 34c41193-75d1-42b9-a383-3a0b6b017b7e
+langcode: en
+status: true
+dependencies: {  }
+name: School
+vid: school
+description: ''
+weight: 0

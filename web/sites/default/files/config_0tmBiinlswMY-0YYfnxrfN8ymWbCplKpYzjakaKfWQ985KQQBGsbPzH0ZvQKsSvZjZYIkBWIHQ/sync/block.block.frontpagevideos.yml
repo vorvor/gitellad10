@@ -1,0 +1,30 @@
+uuid: 92c8d7a4-9123-42c7-a69a-c6d9932b9c16
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:b93d50cb-3c8f-48e1-8350-77f1cffeff29'
+  module:
+    - block_content
+    - system
+  theme:
+    - gizella
+id: frontpagevideos
+theme: gizella
+region: content
+weight: 1
+provider: null
+plugin: 'block_content:b93d50cb-3c8f-48e1-8350-77f1cffeff29'
+settings:
+  id: 'block_content:b93d50cb-3c8f-48e1-8350-77f1cffeff29'
+  label: 'Kapcsolódó tartalmak'
+  label_display: visible
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '<front>'
